@@ -1,3 +1,8 @@
+-- XPC Solutions v4 - Silent Aim Edition
+-- South Bronx Edition
+-- True Silent Aim (bullets go to head, no mouse movement)
+-- UI: Blanco y Negro, Grande, Rectangular, Toggles persistentes
+
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local UserInputService = game:GetService("UserInputService")
@@ -1299,5 +1304,7 @@ RunService.RenderStepped:Connect(function()
     end
 end)
 
-print("=== XPC Solutions v4 ===")
+print("=== XPC Solutions v4 - Silent Aim Edition ===")
+print("UI: Blanco y Negro | Tamaño: 500x650")
+print("Toggles persistentes entre pestañas")
 print("Presiona INSERT para toggle UI")
